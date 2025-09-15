@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Suite">
+    <test name="YouTube API Tests">
+        <classes>
+            <class name="streaming.tests.YouTubeVideoTests"/>
+        </classes>
+    </test>
+</suite>

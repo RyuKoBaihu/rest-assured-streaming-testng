@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T19:41:07 BRT" name="Surefire suite" finished-at="2025-09-15T19:41:08 BRT" duration-ms="1458">
+    <groups>
+    </groups>
+    <test started-at="2025-09-15T19:41:07 BRT" name="Surefire test" finished-at="2025-09-15T19:41:08 BRT" duration-ms="1458">
+      <class name="streaming.tests.YouTubeVideoTests">
+        <test-method is-config="true" signature="init()[pri:0, instance:streaming.tests.YouTubeVideoTests@327bcebd]" started-at="2025-09-15T19:41:07 BRT" name="init" finished-at="2025-09-15T19:41:07 BRT" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="shouldReturnVideo()[pri:1, instance:streaming.tests.YouTubeVideoTests@327bcebd]" started-at="2025-09-15T19:41:07 BRT" name="shouldReturnVideo" description="200 OK and items[0] present" finished-at="2025-09-15T19:41:08 BRT" duration-ms="1421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldReturnVideo -->
+      </class> <!-- streaming.tests.YouTubeVideoTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,3 @@
+streaming\base\RestBase.class
+streaming\client\YouTubeApi.class
+streaming\tests\YouTubeVideoTests.class
