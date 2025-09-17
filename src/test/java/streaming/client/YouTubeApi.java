@@ -26,16 +26,17 @@ public class YouTubeApi {
                 .response();
     }
 
-    public Response getCaptions(String videoId) {
+    public Response getStatistics(String videoId) {
         return given()
                 .accept(ContentType.JSON)
-                .queryParam("part", "snippet")
-                .queryParam("videoId", videoId)
+                .queryParam("part", "statistics")
+                .queryParam("id", videoId)
                 .queryParam("key", apiKey)
                 .when()
-                .get("/captions")
+                .get("/videos")
                 .then()
                 .extract()
                 .response();
     }
+
 }
